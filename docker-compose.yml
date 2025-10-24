@@ -1,0 +1,13 @@
+services:
+  postgres:
+    image: postgres:15.6
+    container_name: postgres_db_temp
+    volumes:
+      - ./postgres_data:/var/lib/postgresql/data
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: temp
+      POSTGRES_USER: user_1
+      POSTGRES_PASSWORD: 123456789
+    ports:
+      - "5455:5432"

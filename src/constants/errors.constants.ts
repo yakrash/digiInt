@@ -1,0 +1,13 @@
+export const ERROR_WRONG_TOKEN = 'wrong token';
+export const ERROR_DATA_NOT_FOUND = 'data not found';
+export const ERROR_USER_WITH_LOGIN_NOT_FOUND = (login: string) => `User with login ${login} not found.`;
+export const ERROR_USER_WITH_ID_NOT_FOUND = (id: number) => `User with id ${id} not found.`;
+export const ERROR_USER_LOCKED = 'User locked';
+export const ERROR_INCORRECT_LOGIN_PASSWORD = 'Incorrect login password';
+export const ERROR_REFRESH_TOKEN = 'Refresh token error';
+export const ERROR_SESSION_NOT_FOUND = 'Session not found';
+export const ERROR_CREATING_USER = 'Error creating user';
+export const ERROR_USER_EXIST = 'User already exists';
+export const ERROR_WRONG_PASSWORD = 'wrong password';
+export const ERROR_REGISTER_USER = 'error register user';
+export const ERROR_SEND_EMAIL = 'Error sending email';
